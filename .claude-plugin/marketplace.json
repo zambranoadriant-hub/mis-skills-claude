@@ -1,0 +1,12 @@
+{
+  "name": "agrega-skill",
+  "owner": {
+    "name": "zambranoadriant-hub"
+  },
+  "plugins": [
+    {
+      "name": "agrega-skill",
+      "source": "./plugins/agrega-skill"
+    }
+  ]
+}
